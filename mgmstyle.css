@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a3a4a5;
+    margin: 0;
+}
+
+header {
+    background-color: #1e2329;
+    color: rgb(17, 6, 6);
+    text-align: center;
+    padding: 20px;
+}
+
+.logo {
+    width:  50pc;
+    display:ruby-base;
+    margin: auto;
+}
+
+nav {
+    background-color: #0055aa;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #333;
+}
+
+th {
+    background-color: #0055aa;
+    color: white;
+}
+
+th, td {
+    padding: 30px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: #003366;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0055aa;
+}
+
+footer {
+    background-color: #003366;
+    color: rgb(32, 6, 6);
+    text-align: center;
+    padding: 10px;
+}
